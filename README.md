@@ -1,6 +1,6 @@
 # TOPSIS for Pre-trained Text Summarization Models
 
-This project is submitted as part of **Assignment-5 (L1)** for the course **UCS654**.
+This project is submitted as part of **Assignment-5 (L3)** for the course **UCS654**.
 
 **Submitted by:**  
 Dhruv Sethi (102303785)
