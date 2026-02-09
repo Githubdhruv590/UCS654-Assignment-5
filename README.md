@@ -91,9 +91,8 @@ The output file `result.csv` contains the **TOPSIS Score** and **Rank** for each
 
 ## 🏆 Conclusion
 
-Based on the TOPSIS analysis, **PEGASUS-arXiv** achieved the highest rank among the evaluated models.  
-It provides an optimal balance between summarization quality (ROUGE scores) and computational efficiency, making it the most suitable choice for text summarization tasks under the given criteria.
-
+**LED-base-16384** is identified as the most suitable pre-trained model for
+Text Summarization based on the given criteria and weights.
 ---
 
 ## 📝 Notes
